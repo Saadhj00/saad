@@ -1,0 +1,9 @@
+html[dir="rtl"] body { font-family: var(--font-arabic), sans-serif; }
+html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] .brand { font-family: var(--font-arabic), sans-serif; }
+html[dir="rtl"] .nav__link::after { transform-origin: right; }
+html[dir="rtl"] .drawer { transform: translateX(-105%); }
+html[dir="rtl"] .drawer.is-open { transform: translateX(0); }
+html[dir="rtl"] .drawer--wishlist { inset-inline-end: auto; inset-inline-start: 0; }
+html[dir="rtl"] .text-link:hover span, html[dir="rtl"] .button:hover span:last-child { transform: translateX(-3px); }
+html[dir="rtl"] .hero h1, html[dir="rtl"] .story-copy, html[dir="rtl"] .faq-intro { text-align: start; }
+html[dir="rtl"] .review-card__author { text-align: start; }

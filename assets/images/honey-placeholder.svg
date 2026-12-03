@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-labelledby="title">
+  <title id="title">Tammant honey illustration</title>
+  <rect width="640" height="640" fill="#f3e8d5"/>
+  <circle cx="320" cy="275" r="205" fill="#ead6ad"/>
+  <path d="M253 171h134l18 42v38l44 45v170c0 26-21 47-47 47H238c-26 0-47-21-47-47V296l44-45v-38z" fill="#fff8e7" stroke="#3b2416" stroke-width="8"/>
+  <path d="M256 178h128v39H256z" rx="8" fill="#d99a24" stroke="#3b2416" stroke-width="8"/>
+  <path d="M198 308h244v145c0 20-16 36-36 36H234c-20 0-36-16-36-36z" fill="#f5c451"/>
+  <path d="m320 320 46 27v54l-46 27-46-27v-54z" fill="none" stroke="#fff8e7" stroke-width="7"/>
+  <path d="M310 359c0-9 20-9 20 0 0 7-10 20-10 20s-10-13-10-20z" fill="#3b2416"/>
+  <text x="320" y="565" fill="#3b2416" font-family="Georgia,serif" font-size="29" text-anchor="middle">Tammant · natural honey</text>
+</svg>

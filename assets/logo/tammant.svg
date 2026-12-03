@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="96" viewBox="0 0 300 96" role="img" aria-labelledby="title">
+  <title id="title">Tammant</title>
+  <g fill="none" stroke="#d99a24" stroke-width="3">
+    <path d="M47 8 68 20v24L47 56 26 44V20z"/>
+    <path d="M47 15v20m-10-9 10 6 10-6"/>
+  </g>
+  <path d="M39 32c3 2 5 3 8 3s5-1 8-3" fill="none" stroke="#3b2416" stroke-width="2"/>
+  <text x="84" y="46" fill="#3b2416" font-family="Georgia,serif" font-size="35" letter-spacing="1">Tammant</text>
+  <text x="86" y="64" fill="#786b5d" font-family="Arial,sans-serif" font-size="8" letter-spacing="3">NATURE'S GOLDEN TREASURE</text>
+</svg>
